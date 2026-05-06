@@ -1,0 +1,5 @@
+data/
+weights/
+src/__pycache__
+src/utils/__pycache__
+results
